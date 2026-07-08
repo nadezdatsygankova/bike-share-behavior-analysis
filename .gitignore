@@ -1,0 +1,39 @@
+
+
+# OS / editor
+.DS_Store
+.vscode/
+
+# Environment files
+.env
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# R
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Quarto / notebooks / rendered outputs
+.quarto/
+*_cache/
+
+# Large or derived data
+/data/raw/
+/data/processed/
+/outputs/
+
+# Generated visuals and reports (keep if you want to publish final artifacts)
+# /visuals/
+# /docs/*.html
+# /docs/*.pdf
+
+# Logs
+*.log
+AGENTS.md
